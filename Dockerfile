@@ -1,5 +1,5 @@
 FROM node:22-bookworm-slim
-RUN apt-get update && apt-get install -y --no-install-recommends curl xz-utils libx11-6 libxi6 libxkbcommon0 libgl1 libegl1 libsm6 libxext6 libxrender1 libxfixes3 && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl xz-utils libx11-6 libxi6 libxkbcommon0 libgl1 libegl1 libsm6 libxext6 libxrender1 libxfixes3 && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY package.json ./
 COPY src ./src
