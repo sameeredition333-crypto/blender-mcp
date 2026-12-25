@@ -1,0 +1,4 @@
+.env.local
+output/
+blender/
+node_modules/
